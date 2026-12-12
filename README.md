@@ -1,4 +1,4 @@
-![Han Wang · Futaoj，山间的信号塔](./signal.png)
+![Han Wang · Futaoj，山间的信号塔](./signal.gif)
 
 你好，我是 **Han Wang**。我用 Python 连接不同的消息平台，也用 Kotlin 做 Android 阅读工具。
 
