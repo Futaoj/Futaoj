@@ -2,7 +2,7 @@
   <img src="./signal.gif" alt="Han Wang · Futaoj，暮色中的山间信号塔" width="100%">
 </p>
 
-## <img src="./assets/radio.png" width="24" align="absmiddle" alt=""> 开源项目
+## 开源项目
 
 ### [NekoDrop](https://github.com/zheznanohana/nekodrop) &nbsp;<sub><code>开源贡献</code> · Windows 跨设备互传</sub>
 
@@ -45,9 +45,7 @@
 
 <br>
 
-<a id="stack"></a>
-
-## <img src="./assets/chip.png" width="24" align="absmiddle" alt=""> 技术栈
+## 技术栈
 
 | 领域 | 技术与实践 |
 | :--- | :--- |
@@ -59,9 +57,7 @@
 
 <br>
 
-<a id="beyond-code"></a>
-
-## <img src="./assets/sunset.png" width="24" align="absmiddle" alt=""> 代码之外
+## 代码之外
 
 - 曾在多项技术竞赛中获奖
 - 喜欢折腾终端工具链，给手边的设备组网、共享算力
