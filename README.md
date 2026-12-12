@@ -2,31 +2,6 @@
   <img src="./signal.gif" alt="Han Wang · Futaoj，暮色中的山间信号塔" width="100%">
 </p>
 
-<div align="center">
-
-# 汪涵 · Han Wang
-
-**Forward Deployed Engineer**
-
-<p>
-  <a href="#projects">开源项目</a>
-  &nbsp;·&nbsp;
-  <a href="#stack">技术栈</a>
-  &nbsp;·&nbsp;
-  <a href="#beyond-code">代码之外</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/zheznanohana/nekodrop/pulls?q=is%3Apr+author%3AFutaoj+is%3Amerged">NekoDrop 贡献记录 ↗</a>
-</p>
-
-</div>
-
-> 专注于**全栈开发与物联网边缘协同**，同时探索**多智能体、RAG 知识库与本地大模型推理**。<br>
-> 我享受与用户一起定位日常流程中最费力的那一步，快速写出原型，并将其稳定部署到真实设备上。
-
-<br>
-
-<a id="projects"></a>
-
 ## <img src="./assets/radio.png" width="24" align="absmiddle" alt=""> 开源项目
 
 ### [NekoDrop](https://github.com/zheznanohana/nekodrop) &nbsp;<sub><code>开源贡献</code> · Windows 跨设备互传</sub>
